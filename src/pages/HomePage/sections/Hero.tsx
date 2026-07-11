@@ -20,7 +20,7 @@ export default function HeroSection(): React.JSX.Element {
             text: "View Our Portfolio",
             href: "#portfolio",
           }}
-          imageSrc="https://storage.googleapis.com/webild/users/user_3GEz1n3oxKMP5qv5E0IRXfgtybC/uploaded-1783806377805-6ay0gt99.jpg"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3GEz1n3oxKMP5qv5E0IRXfgtybC/uploaded-1783806737478-85ggptrj.jpg"
           textAnimation="fade-blur"
         />
         </SectionErrorBoundary>
