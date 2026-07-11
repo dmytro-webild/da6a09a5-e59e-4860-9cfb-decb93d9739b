@@ -17,7 +17,7 @@ export default function StaffingSection(): React.JSX.Element {
             {
               title: "Management Team",
               description: "Experienced leaders ensuring flawless execution of your events.",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3GEz1n3oxKMP5qv5E0IRXfgtybC/uploaded-1783806614912-obhcgdis.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3GEz1n3oxKMP5qv5E0IRXfgtybC/uploaded-1783806516379-ogea9ldn.png",
             },
             {
               title: "Bartenders & Captains",
