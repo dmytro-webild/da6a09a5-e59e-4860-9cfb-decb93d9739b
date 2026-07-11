@@ -15,9 +15,9 @@ export default function StaffingSection(): React.JSX.Element {
           description="Excellence in service, poise, and professional presentation."
           items={[
             {
-              title: "Professional Servers",
-              description: "Highly trained staff for formal dinners and events.",
-              imageSrc: "http://img.b2bpic.net/free-photo/bartender-pours-cocktail-mix-into-glass_140725-4949.jpg",
+              title: "Management Team",
+              description: "Experienced leaders ensuring flawless execution of your events.",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3GEz1n3oxKMP5qv5E0IRXfgtybC/uploaded-1783806516379-ogea9ldn.png",
             },
             {
               title: "Bartenders & Captains",
