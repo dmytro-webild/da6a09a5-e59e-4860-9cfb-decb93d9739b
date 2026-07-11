@@ -38,7 +38,14 @@ export default function Layout() {
 ];
 
   return (
-    <StyleProvider buttonVariant="arrow" siteBackground="gridDots" heroBackground="gradientBars">
+    <StyleProvider buttonVariant="arrow" siteBackground="none" heroBackground="none">
+      <div className="fixed inset-0 z-[-1]">
+        <img 
+          src="https://storage.googleapis.com/webild/users/user_3GEz1n3oxKMP5qv5E0IRXfgtybC/uploaded-1783810949570-epm9cm87.png" 
+          alt="Background" 
+          className="w-full h-full object-cover"
+        />
+      </div>
       <SiteBackgroundSlot />
       <SectionErrorBoundary name="navbar">
         <NavbarFloating
