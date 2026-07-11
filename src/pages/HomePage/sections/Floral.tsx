@@ -22,7 +22,7 @@ export default function FloralSection(): React.JSX.Element {
             {
               title: "Tablescape Concept",
               description: "Luxury centerpieces that define the reception atmosphere.",
-              imageSrc: "http://img.b2bpic.net/free-photo/greenery-bouquet-with-roses-stand-feast-table_8353-11476.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3GEz1n3oxKMP5qv5E0IRXfgtybC/uploaded-1783811566031-gvniiyps.jpg",
             },
             {
               title: "Large Installations",
