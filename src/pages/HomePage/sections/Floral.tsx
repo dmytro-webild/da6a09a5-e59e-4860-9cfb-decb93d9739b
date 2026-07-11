@@ -26,8 +26,8 @@ export default function FloralSection(): React.JSX.Element {
             },
             {
               title: "Large Installations",
-              description: "Breathtaking chuppahs and statement floral backgrounds.",
-              imageSrc: "http://img.b2bpic.net/free-photo/beautiful-bouquet-white-flowers-vase-wedding-ceremony_181624-33238.jpg",
+              description: "Breathtaking ceremonies and statement floral backgrounds.",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3GEz1n3oxKMP5qv5E0IRXfgtybC/uploaded-1783811640093-pc08os5g.jpg",
             },
           ]}
           textAnimation="slide-up"
