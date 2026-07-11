@@ -10,28 +10,12 @@ export default function StaffingSection(): React.JSX.Element {
     <div id="staffing" data-section="staffing">
         <SectionErrorBoundary name="staffing">
               <FeaturesMediaCards
-          tag="Expertise"
-          title="Hospitality Staffing"
-          description="Excellence in service, poise, and professional presentation."
-          items={[
-            {
-              title: "Management Team",
-              description: "Experienced leaders ensuring flawless execution of your events.",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3GEz1n3oxKMP5qv5E0IRXfgtybC/uploaded-1783806516379-ogea9ldn.png",
-            },
-            {
-              title: "Bartenders & Captains",
-              description: "Master mixologists and floor captains for your convenience.",
-              imageSrc: "http://img.b2bpic.net/free-photo/glass-vases-with-burning-white-candles_1304-4959.jpg",
-            },
-            {
-              title: "Kosher Specialists",
-              description: "Dedicated professionals experienced in kosher event standards.",
-              imageSrc: "http://img.b2bpic.net/free-photo/front-view-bartender-preparing-drink_23-2150346959.jpg",
-            },
-          ]}
-          textAnimation="slide-up"
-        />
+        tag="Expertise"
+        title="Hospitality Staffing"
+        description="Excellence in service, poise, and professional presentation."
+        items={[{"imageSrc":"https://storage.googleapis.com/webild/users/user_3GEz1n3oxKMP5qv5E0IRXfgtybC/uploaded-1783806516379-ogea9ldn.png","title":"Management Team","description":"Experienced leaders ensuring flawless execution of your events."},{"imageSrc":"http://img.b2bpic.net/free-photo/front-view-bartender-preparing-drink_23-2150346959.jpg","description":"Master mixologists crafting signature cocktails for your guests.","title":"Bartenders"},{"imageSrc":"http://img.b2bpic.net/free-photo/glass-vases-with-burning-white-candles_1304-4959.jpg","description":"Professional floor staff providing attentive and elegant service.","title":"Servers"},{"description":"Dedicated professionals experienced in kosher event standards.","title":"Kosher Specialists","imageSrc":"https://storage.googleapis.com/webild/users/user_3GEz1n3oxKMP5qv5E0IRXfgtybC/uploaded-1783806516379-ogea9ldn.png"}]}
+        textAnimation="slide-up"
+      />
         </SectionErrorBoundary>
       </div>
   );
