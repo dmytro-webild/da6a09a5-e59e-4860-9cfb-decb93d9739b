@@ -22,8 +22,8 @@ export default function HeroSection(): React.JSX.Element {
           }}
           items={[
             { imageSrc: "https://storage.googleapis.com/webild/users/user_3GEz1n3oxKMP5qv5E0IRXfgtybC/uploaded-1783807059458-r8e5kkzo.png" },
-            { imageSrc: "http://img.b2bpic.net/free-photo/cheerful-project-manager-showing-presentation-laptop-colleague-office-medium-shot-front-view-teamwork-communication-concept_74855-11609.jpg" },
-            { imageSrc: "http://img.b2bpic.net/free-photo/confident-businesswoman-holding-pen_1098-2049.jpg" },
+            { imageSrc: "https://storage.googleapis.com/webild/users/user_3GEz1n3oxKMP5qv5E0IRXfgtybC/uploaded-1783812789291-y11sm4uj.jpg" },
+            { imageSrc: "https://storage.googleapis.com/webild/users/user_3GEz1n3oxKMP5qv5E0IRXfgtybC/uploaded-1783812789293-tq9ewvr5.png" },
             { imageSrc: "http://img.b2bpic.net/free-photo/woman-holding-notepad-medium-shot_23-2148336946.jpg" }
           ]}
           textAnimation="fade-blur"
