@@ -2,19 +2,23 @@ import ImageOrVideo from "@/components/ui/ImageOrVideo";
 import Carousel from "@/components/ui/Carousel";
 import { motion } from "motion/react";
 
-const items = [
+interface GalleryItem {
+  imageSrc: string;
+  isLogo?: boolean;
+}
+
+const items: GalleryItem[] = [
   {
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3GEz1n3oxKMP5qv5E0IRXfgtybC/uploaded-1784412977431-tr4ghd1f.png",
-    isLogo: true
+    imageSrc: "https://picsum.photos/seed/1494059910/1200/800"
   },
   {
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3GEz1n3oxKMP5qv5E0IRXfgtybC/uploaded-1783812789291-y11sm4uj.jpg"
+    imageSrc: "https://picsum.photos/seed/33936441/1200/800"
   },
   {
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3GEz1n3oxKMP5qv5E0IRXfgtybC/uploaded-1783812789293-tq9ewvr5.png"
+    imageSrc: "https://picsum.photos/seed/1651354754/1200/800"
   },
   {
-    imageSrc: "http://img.b2bpic.net/free-photo/woman-holding-notepad-medium-shot_23-2148336946.jpg"
+    imageSrc: "https://picsum.photos/seed/1765942/1200/800"
   }
 ];
 
@@ -29,10 +33,10 @@ export default function HeroGallerySection() {
       >
         <Carousel className="w-full h-full" itemClassName="w-full h-full">
           {items.map((item, index) => (
-            <div key={index} className={`relative w-full h-full ${item.isLogo ? 'bg-background flex items-center justify-center' : ''}`}>
+            <div key={index} className={`relative w-full h-full ${item.isLogo ?'bg-background flex items-center justify-center' : ''}`}>
               <ImageOrVideo
                 imageSrc={item.imageSrc}
-                className={`w-full h-full ${item.isLogo ? 'object-contain p-8 md:p-16' : 'object-cover'} rounded-none`}
+                className={`w-full h-full ${item.isLogo ?'object-contain p-8' : 'object-cover'} rounded-none`}
               />
               {index === 0 && (
                 <motion.div
