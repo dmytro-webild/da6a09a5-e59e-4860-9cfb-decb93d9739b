@@ -14,7 +14,8 @@ import ContactSection from './HomePage/sections/Contact';
 
 
 
-import HeroGallerySection from './HomePage/sections/HeroGallery';{/* webild-stub @2026-07-18T23:29:46.389Z: Disable the automatic transition or autoplay feature on the slideshow so it scrolls manually. */}
+import HeroGallerySection from './HomePage/sections/HeroGallery';
+import HamsaLuxeTextSection from './HomePage/sections/HamsaLuxeText';{/* webild-stub @2026-07-18T23:29:46.389Z: Disable the automatic transition or autoplay feature on the slideshow so it scrolls manually. */}
 
 export default function HomePage(): React.JSX.Element {
   return (
@@ -24,6 +25,7 @@ export default function HomePage(): React.JSX.Element {
   <StaffingSection />
 
   <FloralSection />
+      <HamsaLuxeTextSection />
 
   <PortfolioSection />
 
