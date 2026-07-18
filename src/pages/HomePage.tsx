@@ -13,6 +13,9 @@ import MetricsSection from './HomePage/sections/Metrics';
 import TestimonialsSection from './HomePage/sections/Testimonials';
 import ContactSection from './HomePage/sections/Contact';
 
+
+{/* webild-stub @2026-07-18T23:29:46.389Z: Disable the automatic transition or autoplay feature on the slideshow so it scrolls manually. */}
+
 export default function HomePage(): React.JSX.Element {
   return (
 <>
