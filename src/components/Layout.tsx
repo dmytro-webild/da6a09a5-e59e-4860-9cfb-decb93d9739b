@@ -41,7 +41,7 @@ export default function Layout() {
     <StyleProvider buttonVariant="arrow" siteBackground="none" heroBackground="none">
       <div className="fixed inset-0 z-[-1]">
         <img 
-          src="https://storage.googleapis.com/webild/users/user_3GEz1n3oxKMP5qv5E0IRXfgtybC/uploaded-1783810949570-epm9cm87.png" 
+          src="https://storage.googleapis.com/webild/users/user_3GEz1n3oxKMP5qv5E0IRXfgtybC/uploaded-1784417740467-uq0gbxc3.png" 
           alt="Background" 
           className="w-full h-full object-cover"
         />
