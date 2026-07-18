@@ -29,11 +29,23 @@ export default function HeroGallerySection() {
       >
         <Carousel className="w-full h-full" itemClassName="w-full h-full">
           {items.map((item, index) => (
-            <div key={index} className={`w-full h-full ${item.isLogo ? 'bg-background flex items-center justify-center' : ''}`}>
+            <div key={index} className={`relative w-full h-full ${item.isLogo ? 'bg-background flex items-center justify-center' : ''}`}>
               <ImageOrVideo
                 imageSrc={item.imageSrc}
                 className={`w-full h-full ${item.isLogo ? 'object-contain p-8 md:p-16' : 'object-cover'} rounded-none`}
               />
+              {index === 0 && (
+                <motion.div
+                  initial={{ opacity: 0, y: 20 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ duration: 1.2, delay: 0.5, ease: "easeOut" }}
+                  className="absolute inset-x-0 bottom-1/4 flex justify-center pointer-events-none"
+                >
+                  <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold text-foreground text-center">
+                    Hamsa Luxe Events
+                  </h1>
+                </motion.div>
+              )}
             </div>
           ))}
         </Carousel>
