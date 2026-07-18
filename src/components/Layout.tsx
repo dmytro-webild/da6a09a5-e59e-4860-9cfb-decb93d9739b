@@ -56,7 +56,7 @@ export default function Layout() {
       }}
      navItems={navItems} />
       </SectionErrorBoundary>
-      <main className="flex-grow">
+      <main className="flex-grow flex flex-col gap-0">
         <Outlet />
       </main>
       <SectionErrorBoundary name="footer">
