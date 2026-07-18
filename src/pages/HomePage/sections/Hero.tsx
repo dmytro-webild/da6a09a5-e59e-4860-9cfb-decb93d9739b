@@ -21,7 +21,7 @@ export default function HeroSection(): React.JSX.Element {
             href: "#portfolio",
           }}
           items={[
-            { imageSrc: "https://storage.googleapis.com/webild/users/user_3GEz1n3oxKMP5qv5E0IRXfgtybC/uploaded-1783807059458-r8e5kkzo.png" },
+            { imageSrc: "https://storage.googleapis.com/webild/users/user_3GEz1n3oxKMP5qv5E0IRXfgtybC/uploaded-1784412977431-tr4ghd1f.png" },
             { imageSrc: "https://storage.googleapis.com/webild/users/user_3GEz1n3oxKMP5qv5E0IRXfgtybC/uploaded-1783812789291-y11sm4uj.jpg" },
             { imageSrc: "https://storage.googleapis.com/webild/users/user_3GEz1n3oxKMP5qv5E0IRXfgtybC/uploaded-1783812789293-tq9ewvr5.png" },
             { imageSrc: "http://img.b2bpic.net/free-photo/woman-holding-notepad-medium-shot_23-2148336946.jpg" }
