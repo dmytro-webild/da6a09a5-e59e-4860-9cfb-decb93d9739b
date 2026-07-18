@@ -4,17 +4,16 @@ import { motion } from "motion/react";
 
 const items = [
   {
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3GEz1n3oxKMP5qv5E0IRXfgtybC/uploaded-1784412977431-tr4ghd1f.png",
-    isLogo: true
+    imageSrc: "https://picsum.photos/seed/1494059910/1200/800"
   },
   {
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3GEz1n3oxKMP5qv5E0IRXfgtybC/uploaded-1783812789291-y11sm4uj.jpg"
+    imageSrc: "https://picsum.photos/seed/33936441/1200/800"
   },
   {
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3GEz1n3oxKMP5qv5E0IRXfgtybC/uploaded-1783812789293-tq9ewvr5.png"
+    imageSrc: "https://picsum.photos/seed/1651354754/1200/800"
   },
   {
-    imageSrc: "http://img.b2bpic.net/free-photo/woman-holding-notepad-medium-shot_23-2148336946.jpg"
+    imageSrc: "https://picsum.photos/seed/1765942/1200/800"
   }
 ];
 
