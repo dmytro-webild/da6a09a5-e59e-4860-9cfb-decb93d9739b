@@ -2,7 +2,12 @@ import ImageOrVideo from "@/components/ui/ImageOrVideo";
 import Carousel from "@/components/ui/Carousel";
 import { motion } from "motion/react";
 
-const items = [
+interface GalleryItem {
+  imageSrc: string;
+  isLogo?: boolean;
+}
+
+const items: GalleryItem[] = [
   {
     imageSrc: "https://picsum.photos/seed/1494059910/1200/800"
   },
@@ -28,10 +33,10 @@ export default function HeroGallerySection() {
       >
         <Carousel className="w-full h-full" itemClassName="w-full h-full">
           {items.map((item, index) => (
-            <div key={index} className={`relative w-full h-full ${item.isLogo ? 'bg-background flex items-center justify-center' : ''}`}>
+            <div key={index} className={`relative w-full h-full ${item.isLogo ?'bg-background flex items-center justify-center' : ''}`}>
               <ImageOrVideo
                 imageSrc={item.imageSrc}
-                className={`w-full h-full ${item.isLogo ? 'object-contain p-8 md:p-16' : 'object-cover'} rounded-none`}
+                className={`w-full h-full ${item.isLogo ?'object-contain p-8' : 'object-cover'} rounded-none`}
               />
               {index === 0 && (
                 <motion.div
