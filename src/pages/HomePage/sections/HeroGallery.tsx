@@ -45,8 +45,8 @@ export default function HeroGallerySection() {
                   transition={{ duration: 1.2, delay: 0.5, ease: "easeOut" }}
                   className="absolute inset-x-0 bottom-1/4 flex justify-center pointer-events-none"
                 >
-                  <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold text-white text-center">
-                    Hamsa Luxe Events
+                  <h1 className="text-6xl md:text-8xl lg:text-9xl font-bold text-white text-center">
+                    Hamsa Luxe
                   </h1>
                 </motion.div>
               )}
