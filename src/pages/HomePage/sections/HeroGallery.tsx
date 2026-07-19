@@ -42,7 +42,7 @@ export default function HeroGallerySection() {
                 <motion.div
                   initial={{ opacity: 0, y: 20 }}
                   animate={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 1.2, delay: 0.5, ease: "easeOut" }}
+                  transition={{ duration: 3, delay: 0.5, ease: "easeOut" }}
                   className="absolute inset-x-0 bottom-1/4 flex justify-center pointer-events-none"
                 >
                   <h1 className="text-6xl md:text-8xl lg:text-9xl font-bold text-white text-center">
