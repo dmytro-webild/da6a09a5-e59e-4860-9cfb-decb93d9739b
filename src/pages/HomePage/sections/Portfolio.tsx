@@ -17,7 +17,7 @@ export default function PortfolioSection(): React.JSX.Element {
             {
               title: "Tablescapes",
               description: "Curated place settings.",
-              imageSrc: "http://img.b2bpic.net/free-photo/details-such-beautiful-table-restaurant_8353-10616.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3GEz1n3oxKMP5qv5E0IRXfgtybC/uploaded-1787454462073-y3wjbgio.jpg",
             },
             {
               title: "Lighting",
