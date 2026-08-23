@@ -9,7 +9,7 @@ interface GalleryItem {
 
 const items: GalleryItem[] = [
   {
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3GEz1n3oxKMP5qv5E0IRXfgtybC/uploaded-1784422393155-42x2hkv4.png"
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3GEz1n3oxKMP5qv5E0IRXfgtybC/uploaded-1787452440899-dkq6xps0.png"
   },
   {
     imageSrc: "https://storage.googleapis.com/webild/users/user_3GEz1n3oxKMP5qv5E0IRXfgtybC/uploaded-1784422393158-qb5appwv.png"
