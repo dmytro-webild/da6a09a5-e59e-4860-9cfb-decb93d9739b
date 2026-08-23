@@ -41,14 +41,15 @@ export default function PortfolioSection(): React.JSX.Element {
               imageSrc: "https://storage.googleapis.com/webild/users/user_3GEz1n3oxKMP5qv5E0IRXfgtybC/uploaded-1787454872290-9j3uxnb1.jpg",
             },
             {
-              title: "Full Styling",
+              title: "Table decorating 
+",
               description: "End-to-end vision planning.",
-              imageSrc: "http://img.b2bpic.net/free-photo/flaxen-package-lies-sparkling-flatware_1304-3242.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3GEz1n3oxKMP5qv5E0IRXfgtybC/uploaded-1787455025343-9e97jco0.png",
             },
             {
-              title: "Private Estate",
-              description: "Transformative event staging.",
-              imageSrc: "http://img.b2bpic.net/free-photo/beautiful-bouquet-roses-is-grass_8353-9602.jpg",
+              title: "Event Management ",
+              description: "Feel like a guest even if your hosting ",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3GEz1n3oxKMP5qv5E0IRXfgtybC/uploaded-1787455085323-nhi1tei8.jpg",
             },
           ]}
           textAnimation="fade-blur"
