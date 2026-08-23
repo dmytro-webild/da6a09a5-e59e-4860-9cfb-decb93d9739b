@@ -15,7 +15,7 @@ const items: GalleryItem[] = [
     imageSrc: "https://storage.googleapis.com/webild/users/user_3GEz1n3oxKMP5qv5E0IRXfgtybC/uploaded-1784422393158-qb5appwv.png"
   },
   {
-    imageSrc: "https://picsum.photos/seed/1651354754/1200/800"
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3GEz1n3oxKMP5qv5E0IRXfgtybC/uploaded-1787452780982-beqgtqdd.png"
   },
   {
     imageSrc: "https://picsum.photos/seed/1765942/1200/800"
