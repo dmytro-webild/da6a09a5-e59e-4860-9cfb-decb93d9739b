@@ -36,9 +36,9 @@ export default function PortfolioSection(): React.JSX.Element {
               imageSrc: "https://storage.googleapis.com/webild/users/user_3GEz1n3oxKMP5qv5E0IRXfgtybC/uploaded-1787454620310-vhxpqrge.png",
             },
             {
-              title: "Lounge",
-              description: "Sophisticated guest seating.",
-              imageSrc: "http://img.b2bpic.net/free-photo/top-view-dining-tables-without-food_23-2150157794.jpg",
+              title: "Bouquets ",
+              description: "Get an custom bouquet of flowers for your special someone ",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3GEz1n3oxKMP5qv5E0IRXfgtybC/uploaded-1787454872290-9j3uxnb1.jpg",
             },
             {
               title: "Full Styling",
