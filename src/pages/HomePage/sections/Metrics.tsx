@@ -14,7 +14,15 @@ export default function MetricsSection(): React.JSX.Element {
           title="Regional Expertise"
           description="Serving the Tri-State area with unwavering attention to detail."
           metrics={[
-
+            {
+              value: "15+",
+              title: "Years of Experience",
+              features: [
+                "Expert Hospitality",
+                "Custom Florals",
+                "Refined Styling",
+              ],
+            },
             {
               value: "500+",
               title: "Events Curated",
