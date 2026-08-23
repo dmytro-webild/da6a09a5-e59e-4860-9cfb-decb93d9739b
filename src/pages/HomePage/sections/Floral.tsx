@@ -17,7 +17,7 @@ export default function FloralSection(): React.JSX.Element {
             {
               title: "Bridal Florals",
               description: "Hand-crafted bouquets and intricate ceremony designs.",
-              imageSrc: "http://img.b2bpic.net/free-photo/blooming-flowers-table-garden_1304-4038.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3GEz1n3oxKMP5qv5E0IRXfgtybC/uploaded-1787453730795-wby7ypis.png",
             },
             {
               title: "Tablescape Concept",
