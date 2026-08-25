@@ -35,18 +35,18 @@ export default function PortfolioSection(): React.JSX.Element {
               imageSrc: "https://storage.googleapis.com/webild/users/user_3GEz1n3oxKMP5qv5E0IRXfgtybC/uploaded-1787454620310-vhxpqrge.png",
             },
             {
-              title: "Lounge",
-              description: "Sophisticated guest seating.",
+              title: "Flower Deocrations ",
+              description: "Flower designs for every table custom to your event",
               imageSrc: "http://img.b2bpic.net/free-photo/top-view-dining-tables-without-food_23-2150157794.jpg",
             },
             {
-              title: "Full Styling",
-              description: "End-to-end vision planning.",
+              title: "Managaement ",
+              description: "Management so you can feel like a guest at your own event ",
               imageSrc: "http://img.b2bpic.net/free-photo/flaxen-package-lies-sparkling-flatware_1304-3242.jpg",
             },
             {
-              title: "Private Estate",
-              description: "Transformative event staging.",
+              title: "Bouquets ",
+              description: "Special Bouquets for your special someone ",
               imageSrc: "http://img.b2bpic.net/free-photo/beautiful-bouquet-roses-is-grass_8353-9602.jpg",
             },
           ]}
