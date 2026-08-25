@@ -7,35 +7,31 @@ import { StyleProvider } from "@/components/ui/StyleProvider";
 
 export default function Layout() {
   const navItems = [
-  {
-    "name": "Staffing",
-    "href": "#staffing"
-  },
-  {
-    "name": "Floral",
-    "href": "#floral"
-  },
-  {
-    "name": "Portfolio",
-    "href": "#portfolio"
-  },
-  {
-    "name": "Contact",
-    "href": "#contact"
-  },
-  {
-    "name": "Hero",
-    "href": "#hero"
-  },
-  {
-    "name": "Metrics",
-    "href": "#metrics"
-  },
-  {
-    "name": "Testimonials",
-    "href": "#testimonials"
-  }
-];
+    {
+      "name": "Staffing",
+      "href": "#staffing"
+    },
+    {
+      "name": "Floral",
+      "href": "#floral"
+    },
+    {
+      "name": "Portfolio",
+      "href": "#portfolio"
+    },
+    {
+      "name": "Contact",
+      "href": "#contact"
+    },
+    {
+      "name": "Hero",
+      "href": "#hero"
+    },
+    {
+      "name": "Testimonials",
+      "href": "#testimonials"
+    }
+  ];
 
   return (
     <StyleProvider buttonVariant="arrow" siteBackground="none" heroBackground="none">
@@ -49,58 +45,59 @@ export default function Layout() {
       <SiteBackgroundSlot />
       <SectionErrorBoundary name="navbar">
         <NavbarFloating
-      logo="Hamsa Luxe"
-      ctaButton={{
-        text: "Consultation",
-        href: "#contact",
-      }}
-     navItems={navItems} />
+          logo="Hamsa Luxe"
+          ctaButton={{
+            text: "Consultation",
+            href: "#contact",
+          }}
+          navItems={navItems}
+        />
       </SectionErrorBoundary>
       <main className="flex-grow flex flex-col gap-0">
         <Outlet />
       </main>
       <SectionErrorBoundary name="footer">
         <FooterBrand
-      brand="Hamsa Luxe"
-      columns={[
-        {
-          items: [
+          brand="Hamsa Luxe"
+          columns={[
             {
-              label: "Services",
+              items: [
+                {
+                  label: "Services",
+                },
+                {
+                  label: "Portfolio",
+                },
+                {
+                  label: "Consultation",
+                },
+              ],
             },
             {
-              label: "Portfolio",
+              items: [
+                {
+                  label: "Privacy Policy",
+                },
+                {
+                  label: "Terms of Service",
+                },
+              ],
             },
             {
-              label: "Consultation",
+              items: [
+                {
+                  label: "Instagram",
+                },
+                {
+                  label: "Pinterest",
+                },
+                {
+                  label: "LinkedIn",
+                },
+              ],
             },
-          ],
-        },
-        {
-          items: [
-            {
-              label: "Privacy Policy",
-            },
-            {
-              label: "Terms of Service",
-            },
-          ],
-        },
-        {
-          items: [
-            {
-              label: "Instagram",
-            },
-            {
-              label: "Pinterest",
-            },
-            {
-              label: "LinkedIn",
-            },
-          ],
-        },
-      ]}
-    />
+          ]}
+        />
       </SectionErrorBoundary>
     </StyleProvider>
   );
