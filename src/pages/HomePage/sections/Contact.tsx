@@ -41,6 +41,31 @@ const ContactInline = () => {
                 <Button text={primaryButton.text} href={primaryButton.href} variant="primary" />
                 <Button text={secondaryButton.text} href={secondaryButton.href} variant="secondary" animationDelay={0.1} />
               </div>
+
+              <div className="w-full max-w-xl mt-8 pt-8 border-t border-foreground/10 text-left">
+                <h3 className="text-xl font-semibold mb-4 text-center">Request a Free Quote</h3>
+                <form onSubmit={(e) => e.preventDefault()} className="flex flex-col gap-4">
+                  <div className="flex flex-col md:flex-row gap-4">
+                    <div className="flex-1 flex flex-col gap-1">
+                      <label className="text-xs uppercase font-medium">Full Name</label>
+                      <input type="text" required placeholder="Your name" className="px-3 py-2 rounded card text-sm outline-none border border-foreground/10" />
+                    </div>
+                    <div className="flex-1 flex flex-col gap-1">
+                      <label className="text-xs uppercase font-medium">Phone Number</label>
+                      <input type="tel" required placeholder="(917) 000-0000" className="px-3 py-2 rounded card text-sm outline-none border border-foreground/10" />
+                    </div>
+                  </div>
+                  <div className="flex flex-col gap-1">
+                    <label className="text-xs uppercase font-medium">Email Address</label>
+                    <input type="email" required placeholder="you@example.com" className="px-3 py-2 rounded card text-sm outline-none border border-foreground/10" />
+                  </div>
+                  <div className="flex flex-col gap-1">
+                    <label className="text-xs uppercase font-medium">Description</label>
+                    <textarea rows={3} placeholder="Tell us what you're looking for..." className="px-3 py-2 rounded card text-sm outline-none border border-foreground/10 resize-none"></textarea>
+                  </div>
+                  <Button text="Submit Quote Request" variant="primary" className="mt-2 w-full" />
+                </form>
+              </div>
             </div>
           </div>
         </ScrollReveal>
