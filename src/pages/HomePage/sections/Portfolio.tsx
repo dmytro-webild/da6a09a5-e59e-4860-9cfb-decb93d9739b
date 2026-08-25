@@ -35,19 +35,22 @@ export default function PortfolioSection(): React.JSX.Element {
               imageSrc: "https://storage.googleapis.com/webild/users/user_3GEz1n3oxKMP5qv5E0IRXfgtybC/uploaded-1787454620310-vhxpqrge.png",
             },
             {
-              title: "Lounge",
-              description: "Sophisticated guest seating.",
-              imageSrc: "http://img.b2bpic.net/free-photo/top-view-dining-tables-without-food_23-2150157794.jpg",
+              title: "Flower Decor",
+              description: "Customized flower decor to fit your event ",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3GEz1n3oxKMP5qv5E0IRXfgtybC/uploaded-1787622810855-18eyvrxv.jpg",
             },
             {
-              title: "Full Styling",
-              description: "End-to-end vision planning.",
-              imageSrc: "http://img.b2bpic.net/free-photo/flaxen-package-lies-sparkling-flatware_1304-3242.jpg",
+              title: "Management 
+",
+              description: "We provide management to your event so that you feel like a guest while your hosting.
+",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3GEz1n3oxKMP5qv5E0IRXfgtybC/uploaded-1787622870881-284ievuk.jpg",
             },
             {
-              title: "Private Estate",
-              description: "Transformative event staging.",
-              imageSrc: "http://img.b2bpic.net/free-photo/beautiful-bouquet-roses-is-grass_8353-9602.jpg",
+              title: "Bouquets 
+",
+              description: "Special gifts for your special someone or also to display at your event ",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3GEz1n3oxKMP5qv5E0IRXfgtybC/uploaded-1787622949880-ffbhpx6y.jpg",
             },
           ]}
           textAnimation="fade-blur"
