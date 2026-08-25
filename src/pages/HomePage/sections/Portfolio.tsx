@@ -22,7 +22,7 @@ export default function PortfolioSection(): React.JSX.Element {
             {
               title: "Lighting",
               description: "Atmospheric candle design.",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3GEz1n3oxKMP5qv5E0IRXfgtybC/uploaded-1787623299402-rerr66w3.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3GEz1n3oxKMP5qv5E0IRXfgtybC/uploaded-1787623136830-7gi0k8r2.jpg",
             },
             {
               title: "Picnic for special occasions ",
