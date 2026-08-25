@@ -25,14 +25,14 @@ export default function PortfolioSection(): React.JSX.Element {
               imageSrc: "https://storage.googleapis.com/webild/users/user_3GEz1n3oxKMP5qv5E0IRXfgtybC/uploaded-1787454519980-diw5khr6.jpg",
             },
             {
-              title: "Rentals",
+              title: "Picnic for special occasions ",
               description: "Luxury furniture coordination.",
-              imageSrc: "http://img.b2bpic.net/free-photo/champagne-flutes-decorated-with-tiny-roses-stand-table_8353-611.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3GEz1n3oxKMP5qv5E0IRXfgtybC/uploaded-1787454607584-2ojmsq00.jpg",
             },
             {
-              title: "Backdrops",
+              title: "Waitstaff ",
               description: "Statement architectural decor.",
-              imageSrc: "http://img.b2bpic.net/free-photo/glasses-table_1157-17816.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3GEz1n3oxKMP5qv5E0IRXfgtybC/uploaded-1787454620310-vhxpqrge.png",
             },
             {
               title: "Lounge",
