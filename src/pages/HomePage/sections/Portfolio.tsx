@@ -37,17 +37,17 @@ export default function PortfolioSection(): React.JSX.Element {
             {
               title: "Flower Deocrations ",
               description: "Flower designs for every table custom to your event",
-              imageSrc: "http://img.b2bpic.net/free-photo/top-view-dining-tables-without-food_23-2150157794.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3GEz1n3oxKMP5qv5E0IRXfgtybC/uploaded-1787625655366-s0asatmd.jpg",
             },
             {
               title: "Managaement ",
               description: "Management so you can feel like a guest at your own event ",
-              imageSrc: "http://img.b2bpic.net/free-photo/flaxen-package-lies-sparkling-flatware_1304-3242.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3GEz1n3oxKMP5qv5E0IRXfgtybC/uploaded-1787455085323-nhi1tei8.jpg",
             },
             {
               title: "Bouquets ",
               description: "Special Bouquets for your special someone ",
-              imageSrc: "http://img.b2bpic.net/free-photo/beautiful-bouquet-roses-is-grass_8353-9602.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3GEz1n3oxKMP5qv5E0IRXfgtybC/uploaded-1787622949880-ffbhpx6y.jpg",
             },
           ]}
           textAnimation="fade-blur"
